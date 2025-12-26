@@ -10,3 +10,7 @@ allow system_app vendor_sysfs_kgsl:dir { read getattr search open };
 r_dir_file(system_app, vendor_sysfs_battery_supply)
 
 get_prop(system_app, vendor_persist_camera_prop)
+
+# Screen recording
+allow system_app media_rw_data_file:file create_file_perms;
+allow system_app media_rw_data_file:dir create_dir_perms;

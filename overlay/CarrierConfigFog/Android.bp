@@ -1,0 +1,5 @@
+runtime_resource_overlay {
+    name: "CarrierConfigFog",
+    theme: "CarrierConfigFog",
+    product_specific: true,
+}

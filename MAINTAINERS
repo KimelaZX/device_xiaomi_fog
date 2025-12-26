@@ -1,0 +1,44 @@
+# Maintainers
+
+## Official Maintainer
+
+### Romeo13card
+- **GitHub:** [@Romeo13card](https://github.com/Romeo13card)
+- **Device:** Xiaomi Redmi 10C / 10 Power
+- **Codename:** fog / rain / wind
+- **Status:** Active
+- **Build Type:** Official
+
+## How to become a maintainer
+
+If you are interested in maintaining this device:
+
+1. Submit high-quality patches
+2. Provide regular build testing
+3. Help other users in issues/discussions
+4. Contact current maintainers
+
+## Device Support
+
+### Supported Variants
+- Redmi 10C (Global) - fog
+- Redmi 10C (India) - rain
+- Redmi 10 Power - wind
+
+### ROM Support
+- Crdroid (Unofficial)
+- LineageOS-based ROMs
+
+## Build Support
+
+This device tree is officially supported for:
+- Android 16 (current)
+- AlphaDroid builds
+
+## Contact
+
+For device-specific issues, please:
+1. Open an issue on GitHub
+2. Tag @Romeo13card in discussions
+3. Check existing issues for known problems
+

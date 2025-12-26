@@ -1,0 +1,5 @@
+runtime_resource_overlay {
+    name: "SettingsProviderFogPower",
+    theme: "SettingsProviderFogPower",
+    vendor: true,
+}

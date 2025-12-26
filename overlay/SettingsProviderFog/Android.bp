@@ -1,0 +1,20 @@
+runtime_resource_overlay {
+    name: "SettingsProviderFog",
+    theme: "SettingsProviderFog",
+    manifest: "AndroidManifest.xml",
+    vendor: true,
+}
+
+runtime_resource_overlay {
+    name: "SettingsProviderRain",
+    theme: "SettingsProviderRain",
+    manifest: "AndroidManifestC3QN.xml",
+    vendor: true,
+}
+
+runtime_resource_overlay {
+    name: "SettingsProviderWind",
+    theme: "SettingsProviderWind",
+    manifest: "AndroidManifestC3QL.xml",
+    vendor: true,
+}
