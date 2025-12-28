@@ -10,5 +10,4 @@ git clone https://github.com/alternoegraha/device_xiaomi_fog-kernel -b ksu-and-b
 # Clone LineageOS' hardware/xiaomi
 git clone -b lineage-23.0 https://github.com/LineageOS/android_hardware_xiaomi hardware/xiaomi
 
-# Clone Leica Camera
-git clone https://gitlab.com/ItzDFPlayer/vendor_xiaomi_miuicamera -b leica-5.0 vendor/xiaomi/miuicamera
+

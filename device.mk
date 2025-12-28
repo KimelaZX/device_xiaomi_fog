@@ -586,5 +586,3 @@ $(call inherit-product, vendor/xiaomi/fog/fog-vendor.mk)
 # ViperFX
 $(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
 
-# MiuiCamera
-$(call inherit-product, vendor/xiaomi/miuicamera/config.mk)
