@@ -10,4 +10,6 @@ git clone https://github.com/alternoegraha/device_xiaomi_fog-kernel -b ksu-and-b
 # Clone LineageOS' hardware/xiaomi
 git clone -b lineage-23.0 https://github.com/LineageOS/android_hardware_xiaomi hardware/xiaomi
 
+# Clone ViperFX
+git clone https://github.com/elpaablo/packages_apps_ViPER4AndroidFX -b alpha-16.1 packages/apps/ViPER4AndroidFX
 
