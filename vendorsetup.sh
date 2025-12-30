@@ -2,7 +2,7 @@
 rm -rf hardware/google/pixel/kernel_headers/Android.bp
 
 # Clone vendor tree
-git clone -b alpha-16.1 https://github.com/AlphaDroid-devices/vendor_xiaomi_fog vendor/xiaomi/fog
+git clone  https://github.com/alternoegraha/vendor_xiaomi_fog  -b fifteen-qpr2 vendor/xiaomi/fog
 
 # Clone prebuilt kernel
 git clone https://github.com/alternoegraha/device_xiaomi_fog-kernel -b ksu-and-bpf  device/xiaomi/fog-kernel
